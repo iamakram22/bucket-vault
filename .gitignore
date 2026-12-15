@@ -2,3 +2,4 @@
 Thumbs.db
 *.log
 
+.git-sha1-backup/
